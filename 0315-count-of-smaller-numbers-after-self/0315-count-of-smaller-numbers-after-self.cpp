@@ -35,7 +35,7 @@ public:
             }
         }
 
-        while(left <= mid) {
+        while(left <= mid){
             count[arr[left].second] += right_count;
             temp.push_back(arr[left++]);
         }
