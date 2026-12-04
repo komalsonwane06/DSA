@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
 | [0227-basic-calculator-ii](https://github.com/komalsonwane06/DSA/tree/master/0227-basic-calculator-ii) |
 | [0264-ugly-number-ii](https://github.com/komalsonwane06/DSA/tree/master/0264-ugly-number-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/komalsonwane06/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/komalsonwane06/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/komalsonwane06/DSA/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/komalsonwane06/DSA/tree/master/0085-maximal-rectangle) |
 | [0264-ugly-number-ii](https://github.com/komalsonwane06/DSA/tree/master/0264-ugly-number-ii) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/komalsonwane06/DSA/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -301,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/komalsonwane06/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
