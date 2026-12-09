@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/komalsonwane06/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/komalsonwane06/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/komalsonwane06/DSA/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/komalsonwane06/DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/komalsonwane06/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/komalsonwane06/DSA/tree/master/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/komalsonwane06/DSA/tree/master/0506-relative-ranks) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/komalsonwane06/DSA/tree/master/0085-maximal-rectangle) |
 | [0264-ugly-number-ii](https://github.com/komalsonwane06/DSA/tree/master/0264-ugly-number-ii) |
+| [0494-target-sum](https://github.com/komalsonwane06/DSA/tree/master/0494-target-sum) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/komalsonwane06/DSA/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Matrix
 |  |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/komalsonwane06/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/komalsonwane06/DSA/tree/master/0090-subsets-ii) |
 | [0257-binary-tree-paths](https://github.com/komalsonwane06/DSA/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/komalsonwane06/DSA/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -317,4 +320,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/komalsonwane06/DSA/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/komalsonwane06/DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
