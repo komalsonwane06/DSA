@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/komalsonwane06/DSA/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/komalsonwane06/DSA/tree/master/0630-course-schedule-iii) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/komalsonwane06/DSA/tree/master/0871-minimum-number-of-refueling-stops) |
+| [0888-fair-candy-swap](https://github.com/komalsonwane06/DSA/tree/master/0888-fair-candy-swap) |
 | [0912-sort-an-array](https://github.com/komalsonwane06/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/komalsonwane06/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/komalsonwane06/DSA/tree/master/1046-last-stone-weight) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/komalsonwane06/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/komalsonwane06/DSA/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/komalsonwane06/DSA/tree/master/0621-task-scheduler) |
+| [0888-fair-candy-swap](https://github.com/komalsonwane06/DSA/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/komalsonwane06/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1338-reduce-array-size-to-the-half](https://github.com/komalsonwane06/DSA/tree/master/1338-reduce-array-size-to-the-half) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/komalsonwane06/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/komalsonwane06/DSA/tree/master/0506-relative-ranks) |
 | [0621-task-scheduler](https://github.com/komalsonwane06/DSA/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/komalsonwane06/DSA/tree/master/0630-course-schedule-iii) |
+| [0888-fair-candy-swap](https://github.com/komalsonwane06/DSA/tree/master/0888-fair-candy-swap) |
 | [0912-sort-an-array](https://github.com/komalsonwane06/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/komalsonwane06/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/komalsonwane06/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -284,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/komalsonwane06/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0349-intersection-of-two-arrays](https://github.com/komalsonwane06/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/komalsonwane06/DSA/tree/master/0493-reverse-pairs) |
+| [0888-fair-candy-swap](https://github.com/komalsonwane06/DSA/tree/master/0888-fair-candy-swap) |
 ## Binary Indexed Tree
 |  |
 | ------- |
