@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/komalsonwane06/DSA/tree/master/0006-zigzag-conversion) |
 | [0227-basic-calculator-ii](https://github.com/komalsonwane06/DSA/tree/master/0227-basic-calculator-ii) |
 | [0257-binary-tree-paths](https://github.com/komalsonwane06/DSA/tree/master/0257-binary-tree-paths) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/komalsonwane06/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
