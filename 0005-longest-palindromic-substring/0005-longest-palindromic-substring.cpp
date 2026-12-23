@@ -23,9 +23,7 @@ public:
         string ans;
         int p = pq.top().second.first;
         int q = pq.top().second.second;
-        for(int i=p; i<=q; i++){
-            ans += s[i];
-        }
+        ans += s.substr(p, q-p+1);
         return ans;
     }
 };
