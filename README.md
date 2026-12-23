@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/komalsonwane06/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/komalsonwane06/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0143-reorder-list](https://github.com/komalsonwane06/DSA/tree/master/0143-reorder-list) |
 | [0349-intersection-of-two-arrays](https://github.com/komalsonwane06/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/komalsonwane06/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/komalsonwane06/DSA/tree/master/0006-zigzag-conversion) |
 | [0227-basic-calculator-ii](https://github.com/komalsonwane06/DSA/tree/master/0227-basic-calculator-ii) |
 | [0257-binary-tree-paths](https://github.com/komalsonwane06/DSA/tree/master/0257-binary-tree-paths) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/komalsonwane06/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/komalsonwane06/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/komalsonwane06/DSA/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/komalsonwane06/DSA/tree/master/0070-climbing-stairs) |
@@ -343,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/komalsonwane06/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/komalsonwane06/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
